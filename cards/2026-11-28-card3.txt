@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-11-28-card3
+Built: 2026-11-29T01:26:14+00:00
+Salt: 5da919c42ae9f46ff21b43d25a9447c0
+Model: points v4
+
+#136 | logged 2026-11-29T01:26:13+00:00 | NBA | Jabari Walker UNDER 10.5 points (-104 @ draftkings) 1u | model points v4
+#137 | logged 2026-11-29T01:26:13+00:00 | NBA | Anfernee Simons UNDER 15.5 points (-102 @ draftkings) 1u | model points v4

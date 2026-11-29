@@ -1,0 +1,8 @@
+AICAPPR — OFFICIAL CARD 2026-11-28-card2
+Built: 2026-11-29T00:56:15+00:00
+Salt: b7809359add2b89308c7db9cc9d196f8
+Model: points v4
+
+#133 | logged 2026-11-29T00:56:15+00:00 | NBA | Jared McCain UNDER 14.5 points (-113 @ betrivers) 1u | model points v4
+#134 | logged 2026-11-29T00:56:15+00:00 | NBA | Ivica Zubac UNDER 13.5 points (-105 @ betmgm) 1u | model points v4
+#135 | logged 2026-11-29T00:56:15+00:00 | NBA | Buddy Hield UNDER 15.5 points (-113 @ betrivers) 1u | model points v4
