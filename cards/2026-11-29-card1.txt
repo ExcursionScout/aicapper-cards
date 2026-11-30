@@ -1,0 +1,10 @@
+AICAPPR — OFFICIAL CARD 2026-11-29-card1
+Built: 2026-11-29T22:56:22+00:00
+Salt: 72b500338d19303fabd130c4d0deb8ea
+Model: points v4
+
+#138 | logged 2026-11-29T22:56:18+00:00 | NBA | Jordan Poole OVER 10.5 points (-102 @ draftkings) 1u | model points v4
+#139 | logged 2026-11-29T22:56:18+00:00 | NBA | Isaiah Joe UNDER 15.5 points (-117 @ draftkings) 1u | model points v4
+#140 | logged 2026-11-29T22:56:18+00:00 | NBA | Daniss Jenkins UNDER 16.5 points (+100 @ espnbet) 1u | model points v4
+#141 | logged 2026-11-29T22:56:18+00:00 | NBA | Yves Missi UNDER 7.5 points (-112 @ draftkings) 1u | model points v4
+#142 | logged 2026-11-29T22:56:18+00:00 | NBA | Collin Murray-Boyles UNDER 10.5 points (-115 @ draftkings) 1u | model points v4

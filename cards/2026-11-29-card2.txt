@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-11-29-card2
+Built: 2026-11-30T01:56:17+00:00
+Salt: 329f5cd7e37ab85e4d87f7256c176b4a
+Model: points v4
+
+#143 | logged 2026-11-30T01:56:17+00:00 | NBA | Emanuel Sharp UNDER 6.5 points (-108 @ betrivers) 1u | model points v4
+#144 | logged 2026-11-30T01:56:17+00:00 | NBA | Terrence Shannon Jr. UNDER 16.5 points (+100 @ pinnacle) 1u | model points v4
