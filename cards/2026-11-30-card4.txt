@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-11-30-card4
+Built: 2026-12-01T02:56:16+00:00
+Salt: 55a358f6e577ffd65cb280c3f0db7de1
+Model: points v4
+
+#151 | logged 2026-12-01T02:56:14+00:00 | NBA | DeAndre Jordan OVER 3.5 points (+102 @ fanduel) 1u | model points v4
+#152 | logged 2026-12-01T02:56:14+00:00 | NBA | Emanuel Sharp UNDER 6.5 points (+100 @ williamhill_us) 1u | model points v4
