@@ -1,0 +1,9 @@
+AICAPPR — OFFICIAL CARD 2026-12-02-card1
+Built: 2026-12-03T00:56:52+00:00
+Salt: 6aa436fb8b8ec9e013ab7de69475dc1a
+Model: points v6
+
+#153 | logged 2026-12-03T00:56:23+00:00 | NBA | Jordan Poole OVER 10.5 points (+101 @ draftkings) 1u | model points v6
+#154 | logged 2026-12-03T00:56:23+00:00 | NBA | Bennett Stirtz OVER 7.5 points (-110 @ betmgm) 1u | model points v6
+#155 | logged 2026-12-03T00:56:23+00:00 | NBA | Ivica Zubac UNDER 13.5 points (-105 @ betmgm) 1u | model points v6
+#156 | logged 2026-12-03T00:56:23+00:00 | NBA | Allen Graves UNDER 11.5 points (-101 @ draftkings) 1u | model points v6
