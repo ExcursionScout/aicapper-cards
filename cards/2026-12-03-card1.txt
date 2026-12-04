@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-03-card1
+Built: 2026-12-04T00:56:35+00:00
+Salt: 5d5720febe339da33299c628ec8b2d7d
+Model: assists v1
+
+#159 | logged 2026-12-04T00:56:13+00:00 | NBA | Jaylon Tyson OVER 2.5 assists (+132 @ draftkings) 1u | model assists v1
