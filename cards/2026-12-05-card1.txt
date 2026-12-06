@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-12-05-card1
+Built: 2026-12-06T00:26:42+00:00
+Salt: e9046a2b0420a9057a18289b2d7020d0
+Model: assists v1
+
+#161 | logged 2026-12-06T00:26:09+00:00 | NBA | Neemias Queta UNDER 1.5 assists (+128 @ betrivers) 1u | model assists v1
+#162 | logged 2026-12-06T00:26:09+00:00 | NBA | Kevin Huerter UNDER 2.5 assists (+125 @ betmgm) 1u | model assists v1
