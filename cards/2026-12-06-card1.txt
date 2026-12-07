@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-06-card1
+Built: 2026-12-06T22:56:44+00:00
+Salt: 6e4b8e3e837a21b152043fd31d1c920d
+Model: assists v1
+
+#163 | logged 2026-12-06T22:56:13+00:00 | NBA | Karl-Anthony Towns OVER 4.5 assists (+134 @ fanduel) 1u | model assists v1

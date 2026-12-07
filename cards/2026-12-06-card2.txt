@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-12-06-card2
+Built: 2026-12-06T23:56:51+00:00
+Salt: 96c89437cca12790202ade350a9e9e78
+Model: assists v1
+
+#164 | logged 2026-12-06T23:56:15+00:00 | NBA | Alex Caruso OVER 2.5 assists (+110 @ bovada) 1u | model assists v1
+#165 | logged 2026-12-06T23:56:15+00:00 | NBA | Darius Garland UNDER 6.5 assists (-108 @ betrivers) 1u | model assists v1

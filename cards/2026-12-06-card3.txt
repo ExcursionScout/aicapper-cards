@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-12-06-card3
+Built: 2026-12-07T01:56:43+00:00
+Salt: 45ea91b04778d42c8f6c0add13c61b72
+Model: assists v1
+
+#166 | logged 2026-12-07T01:56:14+00:00 | NBA | Nikola Jokic UNDER 9.5 assists (-122 @ fanduel) 1u | model assists v1
+#167 | logged 2026-12-07T01:56:14+00:00 | NBA | Jamal Murray UNDER 5.5 assists (-111 @ fanduel) 1u | model assists v1
