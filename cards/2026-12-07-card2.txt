@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-07-card2
+Built: 2026-12-08T00:26:54+00:00
+Salt: ff4e71f595e09404092146fd43f7f9a0
+Model: assists v1
+
+#170 | logged 2026-12-08T00:26:16+00:00 | NBA | Christian Anderson OVER 1.5 assists (-125 @ espnbet) 1u | model assists v1

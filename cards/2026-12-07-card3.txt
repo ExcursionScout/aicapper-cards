@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-07-card3
+Built: 2026-12-08T00:56:54+00:00
+Salt: 3a81b9b50b4b8fa4771fce36afdf23a8
+Model: assists v1
+
+#171 | logged 2026-12-08T00:56:17+00:00 | NBA | Tre Jones UNDER 8.5 assists (-131 @ draftkings) 1u | model assists v1

@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-12-07-card1
+Built: 2026-12-07T23:57:01+00:00
+Salt: ce914543a6cd1cb971b862452b43956f
+Model: assists v1
+
+#168 | logged 2026-12-07T23:56:14+00:00 | NBA | Bam Adebayo UNDER 4.5 assists (+137 @ pinnacle) 1u | model assists v1
+#169 | logged 2026-12-07T23:56:14+00:00 | NBA | Andrew Nembhard OVER 6.5 assists (+115 @ bovada) 1u | model assists v1
