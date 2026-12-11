@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-10-card1
+Built: 2026-12-10T23:56:49+00:00
+Salt: cf3e6d669f56fc78a8567ea5536f4053
+Model: assists v1
+
+#172 | logged 2026-12-10T23:56:16+00:00 | NBA | Andrew Nembhard OVER 5.5 assists (-128 @ pinnacle) 1u | model assists v1

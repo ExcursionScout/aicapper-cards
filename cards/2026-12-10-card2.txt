@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-10-card2
+Built: 2026-12-11T00:56:41+00:00
+Salt: 61b4dd6b1b0d99f9fde8a96e61c7c5dc
+Model: assists v1
+
+#173 | logged 2026-12-11T00:56:15+00:00 | NBA | Zaccharie Risacher UNDER 0.5 assists (+175 @ espnbet) 1u | model assists v1

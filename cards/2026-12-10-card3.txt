@@ -1,0 +1,10 @@
+AICAPPR — OFFICIAL CARD 2026-12-10-card3
+Built: 2026-12-11T02:56:45+00:00
+Salt: c6a326c7d35fff014d47eec777238a23
+Model: assists v1
+
+#174 | logged 2026-12-11T02:56:14+00:00 | NBA | Austin Reaves UNDER 5.5 assists (+112 @ betrivers) 1u | model assists v1
+#175 | logged 2026-12-11T02:56:14+00:00 | NBA | Collin Sexton UNDER 2.5 assists (+120 @ hardrockbet) 1u | model assists v1
+#176 | logged 2026-12-11T02:56:14+00:00 | NBA | Domantas Sabonis UNDER 4.5 assists (+110 @ betrivers) 1u | model assists v1
+#177 | logged 2026-12-11T02:56:14+00:00 | NBA | Jamal Murray UNDER 5.5 assists (+100 @ betrivers) 1u | model assists v1
+#178 | logged 2026-12-11T02:56:14+00:00 | NBA | Darius Acuff Jr. UNDER 6.5 assists (-107 @ betrivers) 1u | model assists v1
