@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-12-card1
+Built: 2026-12-13T01:56:37+00:00
+Salt: e78868b75c74e231de63f0cdbcb84366
+Model: assists v1
+
+#179 | logged 2026-12-13T01:56:11+00:00 | NBA | Jaden McDaniels OVER 3.5 assists (-107 @ betrivers) 1u | model assists v1

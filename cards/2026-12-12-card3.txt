@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-12-12-card3
+Built: 2026-12-13T02:56:40+00:00
+Salt: 96baca4f75d431b625a119892fcc9dd6
+Model: assists v1
+
+#182 | logged 2026-12-13T02:56:13+00:00 | NBA | Sidy Cissoko UNDER 1.5 assists (+135 @ betrivers) 1u | model assists v1
+#183 | logged 2026-12-13T02:56:13+00:00 | NBA | Scoot Henderson UNDER 2.5 assists (+125 @ hardrockbet) 1u | model assists v1
