@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-13-card4
+Built: 2026-12-13T23:56:51+00:00
+Salt: 3e50a86d86d008118b05a4d3382bd335
+Model: assists v1
+
+#187 | logged 2026-12-13T23:56:15+00:00 | NBA | Darius Garland UNDER 6.5 assists (-110 @ betmgm) 1u | model assists v1

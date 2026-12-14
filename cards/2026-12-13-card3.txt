@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-13-card3
+Built: 2026-12-13T22:56:45+00:00
+Salt: 0921fcb070c1ca5dcf51ee56c3b01d9d
+Model: assists v1
+
+#186 | logged 2026-12-13T22:56:15+00:00 | NBA | Jabari Smith Jr. UNDER 1.5 assists (+102 @ betrivers) 1u | model assists v1

@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-13-card2
+Built: 2026-12-13T20:26:46+00:00
+Salt: 274795d8f254da3a174b6e0c9e6b9598
+Model: assists v1
+
+#185 | logged 2026-12-13T20:26:14+00:00 | NBA | Immanuel Quickley OVER 6.5 assists (-105 @ bovada) 1u | model assists v1

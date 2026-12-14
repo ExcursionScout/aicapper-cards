@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-13-card1
+Built: 2026-12-13T19:56:42+00:00
+Salt: a307516bb415c7db55bb78c7ad417501
+Model: assists v1
+
+#184 | logged 2026-12-13T19:56:14+00:00 | NBA | Day'Ron Sharpe OVER 3.5 assists (+125 @ hardrockbet) 1u | model assists v1
