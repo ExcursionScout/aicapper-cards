@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-14-card1
+Built: 2026-12-15T01:26:53+00:00
+Salt: 174b6fd0a2ed25a260bab83fe65c38d6
+Model: assists v1
+
+#188 | logged 2026-12-15T01:26:15+00:00 | NBA | Tari Eason OVER 1.5 assists (-110 @ betrivers) 1u | model assists v1

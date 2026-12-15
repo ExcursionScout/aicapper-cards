@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-12-14-card3
+Built: 2026-12-15T02:56:39+00:00
+Salt: 1cfd2642895ae59466f2ffee9c080df5
+Model: assists v1
+
+#190 | logged 2026-12-15T02:56:15+00:00 | NBA | Collin Sexton UNDER 2.5 assists (+110 @ fanduel) 1u | model assists v1
+#191 | logged 2026-12-15T02:56:15+00:00 | NBA | Austin Reaves UNDER 6.5 assists (-125 @ betrivers) 1u | model assists v1
