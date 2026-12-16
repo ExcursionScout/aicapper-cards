@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-15-card2
+Built: 2026-12-16T03:56:35+00:00
+Salt: 9166100c2c6d2519a16e429ad326fe16
+Model: assists v1
+
+#193 | logged 2026-12-16T03:56:11+00:00 | NBA | Nikola Jokic UNDER 8.5 assists (+112 @ betrivers) 1u | model assists v1

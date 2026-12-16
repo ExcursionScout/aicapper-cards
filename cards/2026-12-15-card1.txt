@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-15-card1
+Built: 2026-12-16T00:56:35+00:00
+Salt: 504389a00a3551cb083a2cdc0bd074c7
+Model: assists v1
+
+#192 | logged 2026-12-16T00:56:11+00:00 | NBA | Victor Wembanyama OVER 3.5 assists (+107 @ betrivers) 1u | model assists v1
