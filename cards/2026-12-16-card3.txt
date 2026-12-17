@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-12-16-card3
+Built: 2026-12-17T00:56:56+00:00
+Salt: 974100f6cd69a6893f7f7553692f19b0
+Model: assists v1
+
+#196 | logged 2026-12-17T00:56:15+00:00 | NBA | Aday Mara OVER 2.5 assists (+132 @ betrivers) 1u | model assists v1
+#197 | logged 2026-12-17T00:56:15+00:00 | NBA | Alex Caruso OVER 3.5 assists (+146 @ fanduel) 1u | model assists v1

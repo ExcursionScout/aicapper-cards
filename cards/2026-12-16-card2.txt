@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-16-card2
+Built: 2026-12-17T00:26:42+00:00
+Salt: a9f197fcc8ebd7cf3dd8e901af3e0ba4
+Model: assists v1
+
+#195 | logged 2026-12-17T00:26:14+00:00 | NBA | Jamal Shead OVER 4.5 assists (+120 @ bovada) 1u | model assists v1

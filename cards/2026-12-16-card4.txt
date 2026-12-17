@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-12-16-card4
+Built: 2026-12-17T02:26:48+00:00
+Salt: 8cf1d4596b1c33a4a7de80d83bb34ae7
+Model: assists v1
+
+#198 | logged 2026-12-17T02:26:13+00:00 | NBA | Jaden McDaniels OVER 3.5 assists (+102 @ betrivers) 1u | model assists v1
+#199 | logged 2026-12-17T02:26:13+00:00 | NBA | Rudy Gobert OVER 1.5 assists (-132 @ fanduel) 1u | model assists v1
