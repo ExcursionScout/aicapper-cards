@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-12-17-card1
+Built: 2026-12-17T23:56:43+00:00
+Salt: df2145ea2547dd4d1c23cbd23d8762d3
+Model: assists v1
+
+#200 | logged 2026-12-17T23:56:11+00:00 | NBA | Toumani Camara UNDER 1.5 assists (+135 @ betmgm) 1u | model assists v1
+#201 | logged 2026-12-17T23:56:11+00:00 | NBA | Cooper Flagg OVER 7.5 assists (-110 @ bovada) 1u | model assists v1

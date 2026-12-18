@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-12-17-card2
+Built: 2026-12-18T01:56:44+00:00
+Salt: 1a814213996d1fc9b323ffe61e99d65e
+Model: assists v1
+
+#202 | logged 2026-12-18T01:56:12+00:00 | NBA | Dyson Daniels UNDER 7.5 assists (-124 @ betrivers) 1u | model assists v1
+#203 | logged 2026-12-18T01:56:12+00:00 | NBA | Jamal Murray UNDER 5.5 assists (-120 @ betmgm) 1u | model assists v1
