@@ -1,0 +1,11 @@
+AICAPPR — OFFICIAL CARD 2026-12-18-card1
+Built: 2026-12-19T00:56:57+00:00
+Salt: 416e859c17d9a3242b70352910225e55
+Model: assists v1
+
+#204 | logged 2026-12-19T00:56:18+00:00 | NBA | Jonathan Kuminga OVER 2.5 assists (+162 @ fanduel) 1u | model assists v1
+#205 | logged 2026-12-19T00:56:18+00:00 | NBA | Brayden Burries OVER 3.5 assists (-105 @ betmgm) 1u | model assists v1
+#206 | logged 2026-12-19T00:56:18+00:00 | NBA | Isaiah Stewart UNDER 0.5 assists (+145 @ espnbet) 1u | model assists v1
+#207 | logged 2026-12-19T00:56:18+00:00 | NBA | Tobias Harris UNDER 1.5 assists (+110 @ betrivers) 1u | model assists v1
+#208 | logged 2026-12-19T00:56:18+00:00 | NBA | Dylan Harper UNDER 4.5 assists (+105 @ betmgm) 1u | model assists v1
+#209 | logged 2026-12-19T00:56:18+00:00 | NBA | Ousmane Dieng OVER 4.5 assists (+134 @ fanduel) 1u | model assists v1
