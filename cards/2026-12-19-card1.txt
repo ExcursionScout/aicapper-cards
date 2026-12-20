@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-19-card1
+Built: 2026-12-19T22:56:56+00:00
+Salt: 167ee818fc2351ef8afdd76f03698376
+Model: assists v1
+
+#210 | logged 2026-12-19T22:56:13+00:00 | NBA | Brandon Miller UNDER 2.5 assists (+130 @ betmgm) 1u | model assists v1

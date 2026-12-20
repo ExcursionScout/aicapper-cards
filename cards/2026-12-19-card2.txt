@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-19-card2
+Built: 2026-12-19T23:56:59+00:00
+Salt: 6d701eb1845e977219469b585d66295e
+Model: assists v1
+
+#211 | logged 2026-12-19T23:56:14+00:00 | NBA | Corey Kispert UNDER 1.5 assists (+102 @ betrivers) 1u | model assists v1

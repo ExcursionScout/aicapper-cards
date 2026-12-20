@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-12-19-card3
+Built: 2026-12-20T01:57:08+00:00
+Salt: 66d27c4022839cb2efe04d3c3a1ba361
+Model: assists v1
+
+#212 | logged 2026-12-20T01:56:19+00:00 | NBA | Ziaire Williams OVER 1.5 assists (+122 @ fanduel) 1u | model assists v1
+#213 | logged 2026-12-20T01:56:19+00:00 | NBA | Jamal Murray UNDER 5.5 assists (+122 @ pinnacle) 1u | model assists v1
