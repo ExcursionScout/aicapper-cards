@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-12-20-card1
+Built: 2026-12-20T22:57:07+00:00
+Salt: d57b1d7440c327aee2abe7e0259bdedb
+Model: assists v1
+
+#214 | logged 2026-12-20T22:56:14+00:00 | NBA | Jusuf Nurkic OVER 5.5 assists (+117 @ pinnacle) 1u | model assists v1
+#215 | logged 2026-12-20T22:56:14+00:00 | NBA | Keyonte George UNDER 6.5 assists (-118 @ betmgm) 1u | model assists v1
