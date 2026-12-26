@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-25-card2
+Built: 2026-12-25T21:46:59+00:00
+Salt: 6c420f93a623011944ca5306b64f5d4a
+Model: assists v1
+
+#217 | logged 2026-12-25T21:46:17+00:00 | NBA | Collin Sexton UNDER 2.5 assists (+118 @ fanduel) 1u | model assists v1

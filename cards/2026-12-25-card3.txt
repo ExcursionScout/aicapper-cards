@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-12-25-card3
+Built: 2026-12-26T00:57:05+00:00
+Salt: c2d1bb8a1e8a0ec2a77d7241342cb58f
+Model: assists v1
+
+#218 | logged 2026-12-26T00:56:17+00:00 | NBA | Rudy Gobert OVER 1.5 assists (-160 @ fanduel) 1u | model assists v1
+#219 | logged 2026-12-26T00:56:17+00:00 | NBA | Isaiah Hartenstein UNDER 3.5 assists (+108 @ betrivers) 1u | model assists v1

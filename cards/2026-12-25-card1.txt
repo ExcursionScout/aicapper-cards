@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-25-card1
+Built: 2026-12-25T19:17:00+00:00
+Salt: a865c3107dde40686a90b24b62d77861
+Model: assists v1
+
+#216 | logged 2026-12-25T19:16:17+00:00 | NBA | Paul George UNDER 3.5 assists (+117 @ betrivers) 1u | model assists v1
