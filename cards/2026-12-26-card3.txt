@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-26-card3
+Built: 2026-12-27T03:27:05+00:00
+Salt: 7c66a071200e6e2822b77c097c006f1d
+Model: assists v1
+
+#222 | logged 2026-12-27T03:26:18+00:00 | NBA | Kobe Sanders UNDER 1.5 assists (+130 @ betrivers) 1u | model assists v1

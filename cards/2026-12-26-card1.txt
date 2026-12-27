@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-26-card1
+Built: 2026-12-26T21:57:02+00:00
+Salt: 239317a815d563953b44bee1802a2eaa
+Model: assists v1
+
+#220 | logged 2026-12-26T21:56:18+00:00 | NBA | Ivica Zubac UNDER 1.5 assists (+135 @ betrivers) 1u | model assists v1

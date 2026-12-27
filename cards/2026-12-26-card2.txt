@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-26-card2
+Built: 2026-12-27T00:57:02+00:00
+Salt: a91bd46a19346650d3c87d050ccb1193
+Model: assists v1
+
+#221 | logged 2026-12-27T00:56:19+00:00 | NBA | Daniss Jenkins UNDER 4.5 assists (+122 @ fanduel) 1u | model assists v1
