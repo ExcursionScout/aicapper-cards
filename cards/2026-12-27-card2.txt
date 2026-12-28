@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-27-card2
+Built: 2026-12-27T22:57:10+00:00
+Salt: 9e8a0270d1a432429b7c760e2e712449
+Model: assists v1
+
+#224 | logged 2026-12-27T22:56:21+00:00 | NBA | Caris LeVert UNDER 1.5 assists (+128 @ betrivers) 1u | model assists v1

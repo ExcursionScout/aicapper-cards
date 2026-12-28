@@ -1,0 +1,8 @@
+AICAPPR — OFFICIAL CARD 2026-12-27-card4
+Built: 2026-12-28T01:57:09+00:00
+Salt: 3b3bb17e808efa379110110cad37c800
+Model: assists v1
+
+#226 | logged 2026-12-28T01:56:19+00:00 | NBA | Collin Sexton UNDER 2.5 assists (+125 @ betrivers) 1u | model assists v1
+#227 | logged 2026-12-28T01:56:19+00:00 | NBA | Cameron Boozer OVER 3.5 assists (+100 @ betrivers) 1u | model assists v1
+#228 | logged 2026-12-28T01:56:19+00:00 | NBA | Jaylen Brown UNDER 3.5 assists (+115 @ hardrockbet) 1u | model assists v1

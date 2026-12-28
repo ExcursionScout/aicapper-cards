@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-27-card1
+Built: 2026-12-27T20:27:13+00:00
+Salt: f9c7964d1f437b772f54104d3ab523b5
+Model: assists v1
+
+#223 | logged 2026-12-27T20:26:20+00:00 | NBA | Nikola Topic UNDER 4.5 assists (+105 @ betmgm) 1u | model assists v1
