@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-12-28-card2
+Built: 2026-12-29T03:26:46+00:00
+Salt: d14540c27bfd63067eddfdde881a2ada
+Model: assists v1
+
+#230 | logged 2026-12-29T03:26:19+00:00 | NBA | Donte DiVincenzo UNDER 2.5 assists (+125 @ hardrockbet) 1u | model assists v1
+#231 | logged 2026-12-29T03:26:19+00:00 | NBA | Nikola Jokic UNDER 9.5 assists (-118 @ draftkings) 1u | model assists v1
