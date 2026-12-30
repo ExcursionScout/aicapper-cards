@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-29-card3
+Built: 2026-12-30T02:56:50+00:00
+Salt: f1c816140c0742a68b1d6cee6ab2bb61
+Model: assists v1
+
+#235 | logged 2026-12-30T02:56:20+00:00 | NBA | Julius Randle UNDER 3.5 assists (+110 @ fanduel) 1u | model assists v1

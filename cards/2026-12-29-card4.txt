@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-29-card4
+Built: 2026-12-30T03:26:48+00:00
+Salt: af58c8af36984d59c2e8edb39fc4869e
+Model: assists v1
+
+#236 | logged 2026-12-30T03:26:20+00:00 | NBA | Alperen Sengun OVER 6.5 assists (+108 @ draftkings) 1u | model assists v1
