@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-12-30-card1
+Built: 2026-12-31T00:26:54+00:00
+Salt: d846d3e81e19af54709066069780bbe6
+Model: assists v1
+
+#237 | logged 2026-12-31T00:26:21+00:00 | NBA | Alijah Martin UNDER 1.5 assists (+100 @ bovada) 1u | model assists v1
+#238 | logged 2026-12-31T00:26:21+00:00 | NBA | Jamal Shead UNDER 9.5 assists (-135 @ hardrockbet) 1u | model assists v1

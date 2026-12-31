@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2026-12-30-card3
+Built: 2026-12-31T02:56:50+00:00
+Salt: b65c3f17546481d865f34421c9822c6b
+Model: assists v1
+
+#240 | logged 2026-12-31T02:56:21+00:00 | NBA | Amen Thompson UNDER 4.5 assists (+108 @ betrivers) 1u | model assists v1
+#241 | logged 2026-12-31T02:56:21+00:00 | NBA | Alperen Sengun OVER 6.5 assists (-135 @ bovada) 1u | model assists v1
