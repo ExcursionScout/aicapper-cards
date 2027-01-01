@@ -1,0 +1,8 @@
+AICAPPR — OFFICIAL CARD 2026-12-31-card3
+Built: 2027-01-01T00:56:53+00:00
+Salt: 6a0043b28051e6a2c4ed485d43e29e98
+Model: assists v1
+
+#244 | logged 2027-01-01T00:56:21+00:00 | NBA | Aday Mara OVER 2.5 assists (+110 @ betmgm) 1u | model assists v1
+#245 | logged 2027-01-01T00:56:21+00:00 | NBA | Kenrich Williams UNDER 1.5 assists (+125 @ betmgm) 1u | model assists v1
+#246 | logged 2027-01-01T00:56:21+00:00 | NBA | Trendon Watford UNDER 2.5 assists (-110 @ espnbet) 1u | model assists v1

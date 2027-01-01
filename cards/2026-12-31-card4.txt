@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-31-card4
+Built: 2027-01-01T01:56:48+00:00
+Salt: 70add0a5d7c5449b10f3cc20a12468b6
+Model: assists v1
+
+#247 | logged 2027-01-01T01:56:20+00:00 | NBA | Jose Alvarado UNDER 3.5 assists (-159 @ betrivers) 1u | model assists v1

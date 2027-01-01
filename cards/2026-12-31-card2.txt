@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2026-12-31-card2
+Built: 2026-12-31T20:56:54+00:00
+Salt: 32db1317d4e777cc9c373c37232a53be
+Model: assists v1
+
+#243 | logged 2026-12-31T20:56:21+00:00 | NBA | Rudy Gobert OVER 2.5 assists (+126 @ fanduel) 1u | model assists v1
