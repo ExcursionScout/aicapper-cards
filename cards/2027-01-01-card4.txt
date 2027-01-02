@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2027-01-01-card4
+Built: 2027-01-02T02:26:59+00:00
+Salt: ed39764222e1e4b485d3262a870fc26d
+Model: assists v1
+
+#252 | logged 2027-01-02T02:26:21+00:00 | NBA | Brice Sensabaugh UNDER 1.5 assists (+140 @ betrivers) 1u | model assists v1
+#253 | logged 2027-01-02T02:26:21+00:00 | NBA | Paul George UNDER 4.5 assists (-113 @ fanduel) 1u | model assists v1

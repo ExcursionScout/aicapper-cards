@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2027-01-01-card3
+Built: 2027-01-02T01:26:56+00:00
+Salt: 9288cd2d297b5e7a6b469fffab05ab68
+Model: assists v1
+
+#251 | logged 2027-01-02T01:26:24+00:00 | NBA | Santi Aldama OVER 2.5 assists (+130 @ betmgm) 1u | model assists v1

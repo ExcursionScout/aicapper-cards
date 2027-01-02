@@ -1,0 +1,6 @@
+AICAPPR — OFFICIAL CARD 2027-01-01-card1
+Built: 2027-01-01T21:56:51+00:00
+Salt: 3d68e1b3e313bd8ec2f5bf214eb34f55
+Model: assists v1
+
+#248 | logged 2027-01-01T21:56:21+00:00 | NBA | Dylan Harper UNDER 7.5 assists (-130 @ williamhill_us) 1u | model assists v1

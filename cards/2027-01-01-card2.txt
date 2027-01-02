@@ -1,0 +1,7 @@
+AICAPPR — OFFICIAL CARD 2027-01-01-card2
+Built: 2027-01-02T00:56:51+00:00
+Salt: a7d18533a224d049d1350470a882537a
+Model: assists v1
+
+#249 | logged 2027-01-02T00:56:20+00:00 | NBA | Dean Wade OVER 1.5 assists (+130 @ bovada) 1u | model assists v1
+#250 | logged 2027-01-02T00:56:20+00:00 | NBA | Anfernee Simons UNDER 1.5 assists (+112 @ betrivers) 1u | model assists v1
